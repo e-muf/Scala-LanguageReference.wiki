@@ -1,1 +1,1 @@
-Hecho por Emanuel Flores Martínez. 
+[Introducción a Scala](https://github.com/e-muf/Scala-LanguageReference/wiki/Introducci%C3%B3n-a-Scala)
