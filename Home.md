@@ -5,7 +5,7 @@ Este repositorio te servirá como guía en tu trayecto para aprender Scala y pro
 ## Contenido del repositorio
 
 * **Fundamentos de Scala**
-  * Valores, Variables y Tipos (Values, variables and types)
+  * [Valores, Variables y Tipos (Values, variables and types)](https://github.com/e-muf/Scala-LanguageReference/wiki/Valores,-Variables-y-Tipos)
   * Expresiones (Expressions)
   * Funciones (Functions)
   * Inferencia de tipos (Type inference)
