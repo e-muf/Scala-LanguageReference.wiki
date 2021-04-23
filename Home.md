@@ -5,6 +5,8 @@ Este repositorio te servirá como guía en tu trayecto para aprender Scala y pro
 ## Contenido del repositorio
 
 * **Fundamentos de Scala**
+  * [Introducción a Scala](https://github.com/e-muf/Scala-LanguageReference/wiki/Introducci%C3%B3n-a-Scala)
+  * [¡Hola, Scala!](https://github.com/e-muf/Scala-LanguageReference/wiki/!Hola,-Scala!)
   * [Valores, Variables y Tipos (Values, variables and types)](https://github.com/e-muf/Scala-LanguageReference/wiki/Valores,-Variables-y-Tipos)
   * Expresiones (Expressions)
   * Funciones (Functions)
