@@ -106,3 +106,5 @@ Esto muestra que:
 - Los argumentos de la línea de comandos se ponen automáticamente en una variable denominada `args`.
 - Usted determina el número de elementos en `args` con `args.size` (o `args.length`, si lo prefiere).
 - `args` es un `Array`, y accedes a los elementos de la matriz con `args(0)`, `args(1)`, etc. Como `args` es un objeto, accedes a los elementos del array entre paréntesis (no [] ni ninguna otra sintaxis especial).
+
+Siguiente [Valores, Variables y Tipos](https://github.com/e-muf/Scala-LanguageReference/wiki/Valores,-Variables-y-Tipos)
