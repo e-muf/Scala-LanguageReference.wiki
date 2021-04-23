@@ -101,7 +101,7 @@ $ scala HelloYou Emanuel
 Hello, Emanuel
 ```
 
-Esto muestra:
+Esto muestra que:
 
 - Los argumentos de la línea de comandos se ponen automáticamente en una variable denominada `args`.
 - Usted determina el número de elementos en `args` con `args.size` (o `args.length`, si lo prefiere).
