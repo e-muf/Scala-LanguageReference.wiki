@@ -41,3 +41,5 @@ La interpolación de cadenas es extensible por el usuario con interpoladores per
 Scala está diseñado para interoperar bien con el popular Java Runtime Environment (JRE). En particular, la interacción con el lenguaje de programación Java orientado a objetos convencional es lo más fluida posible. Las funciones más nuevas de Java como SAM, lambdas, anotaciones y genéricos tienen análogos directos en Scala.
 
 Las características de Scala sin análogos de Java, como los parámetros predeterminados y con nombre, se compilan lo más cerca posible de Java. Scala tiene el mismo modelo de compilación (compilación separada, carga dinámica de clases) que tiene Java y permite el acceso a miles de bibliotecas de alta calidad existentes.
+
+Ir a [¡Hola, Scala!](https://github.com/e-muf/Scala-LanguageReference/wiki/!Hola,-Scala!)
