@@ -57,3 +57,18 @@ public class Hello {
     }
 }
 ```
+
+## ¿Otro Hola Mundo en Scala?
+
+Si bien ese primer ejemplo de "Hola, mundo" funciona bien, Scala proporciona una forma de escribir aplicaciones de manera más conveniente. En lugar de incluir un método principal, el objeto puede extender del trait `App`:
+
+```scala
+object Hello2 extends App {
+    println("Hello, world")
+}
+```
+
+Si guardas este código en `Hello.scala`, compílalo con `scalac` y ejecútalo con `scala`, verás el mismo resultado que con el código anterior.
+
+Lo que sucede aquí es que el trait `App` tiene implementado por defecto su propio método principal (`main`), por lo que no es necesario que escriba uno. Más adelante mostraremos cómo puede acceder a los argumentos de la línea de comandos con este enfoque, pero la historia corta es que es fácil: están disponibles en un `Array` de cadenas (`String`) llamada `args`.
+
