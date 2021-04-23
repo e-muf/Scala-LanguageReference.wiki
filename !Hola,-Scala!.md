@@ -72,3 +72,37 @@ Si guardas este código en `Hello.scala`, compílalo con `scalac` y ejecútalo c
 
 Lo que sucede aquí es que el trait `App` tiene implementado por defecto su propio método principal (`main`), por lo que no es necesario que escriba uno. Más adelante mostraremos cómo puede acceder a los argumentos de la línea de comandos con este enfoque, pero la historia corta es que es fácil: están disponibles en un `Array` de cadenas (`String`) llamada `args`.
 
+
+> No lo hemos mencionado todavía, pero un `trait` de Scala es similar a una **clase abstracta** en Java. (Más exactamente, es una combinación de una **clase abstracta** y una **interfaz**, ¡Hablaremos sobre esto más adelante!)
+
+
+Para ver cómo funcionan los argumentos de la línea de comandos cuando su objeto extiende del trait `App`, crearemos el siguiente código fuente en un archivo llamado `HelloYou.scala`:
+
+```scala
+object HelloYou extends App {
+    if (args.size == 0)
+        println("Hello, you")
+    else
+        println("Hello, " + args(0))
+}
+```
+
+Luego compilalo con `scalac`:
+
+`$ scalac HelloYou.scala`
+
+Luego ejecútalo con y sin argumentos de línea de comandos. Aquí tienes un ejemplo:
+
+```shell
+$ scala HelloYou
+Hello, you
+
+$ scala HelloYou Emanuel
+Hello, Emanuel
+```
+
+Esto muestra:
+
+- Los argumentos de la línea de comandos se ponen automáticamente en una variable denominada `args`.
+- Usted determina el número de elementos en `args` con `args.size` (o `args.length`, si lo prefiere).
+- `args` es un `Array`, y accedes a los elementos de la matriz con `args(0)`, `args(1)`, etc. Como `args` es un objeto, accedes a los elementos del array entre paréntesis (no [] ni ninguna otra sintaxis especial).
