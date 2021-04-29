@@ -1,6 +1,6 @@
 # Primer programa en Scala
 
-Como bien se dice, si tu primer programa en cualquier lenguaje no es un ¡Hola, mundo! o ¡Hello, world! tendrás mala suerte. Esto se hace para tener una noción de cómo utilizar el lenguaje, claramente se puede probar con otras frases y se invita al lector que prueba la frase que más le guste.
+Como bien se dice, si tu primer programa en cualquier lenguaje no es un ¡Hola, mundo! o ¡Hello, world! tendrás mala suerte. Esto se hace para tener una noción de cómo utilizar el lenguaje, claramente se puede probar con otras frases y se invita al lector que pruebe la frase que más le guste.
 
 Una vez que se tengan todas las herramientas instaladas, crearemos un archivo llamado `Hello.scala`, donde `Hello` es el nombre de nuestro archivo y que será usado para dar nombre a una clase o a un objeto, y `.scala` es la extensión de nuestro archivo.
 
