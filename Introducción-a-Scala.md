@@ -12,7 +12,7 @@ Scala también es un lenguaje funcional en el sentido de que cada función es un
 
 Además, la noción de Scala de coincidencia de patrones se extiende naturalmente al procesamiento de datos XML con la ayuda de patrones de secuencia que ignoran correctamente, mediante una extensión general a través de objetos extractores. En este contexto, las comprensiones son útiles para formular consultas. Estas características hacen que Scala sea ideal para desarrollar aplicaciones como servicios web.
 
-## Scala tiene tipado estático
+## Scala tiene tipado estático
 
 El sistema de tipos expresivos de Scala impone, en tiempo de compilación, que las abstracciones se utilicen de manera segura y coherente. En particular, el sistema de tipos admite:
 
